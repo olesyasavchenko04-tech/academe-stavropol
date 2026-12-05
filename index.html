@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Академия единоборств — Ставрополь</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-badge">АЕ</span>
+        <div>
+          <div class="logo-title">АКАДЕМИЯ ЕДИНОБОРСТВ</div>
+          <div class="logo-sub">Ставрополь • с 3-х лет и взрослые</div>
+        </div>
+      </div>
+      <a href="#trial" class="btn btn-outline">Пробная тренировка</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="tag">★ 5.0 в 2ГИС • Промышленный район</div>
+        <h1>ВЫХОДИТЬ
+<span>ЗА РАМКИ</span></h1>
+        <p class="hero-text">
+          Тренировки по единоборствам для детей от 3-х лет и взрослых в Ставрополе. 
+          Постановка ударной и борцовской техники, дисциплина и сильное окружение.
+        </p>
+        <div class="hero-actions">
+          <a href="#trial" class="btn btn-primary">Записаться на пробное занятие</a>
+          <a href="#directions" class="btn btn-ghost">Выбрать направление</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>с 3 лет</strong>
+            <span>детские группы</span>
+          </div>
+          <div class="stat">
+            <strong>9+</strong>
+            <span>направлений</span>
+          </div>
+          <div class="stat">
+            <strong>5.0 ★</strong>
+            <span>рейтинг клуба</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="emblem">
+          <div class="emblem-circle">
+            <svg viewBox="0 0 120 120" width="90" height="90" fill="none">
+              <circle cx="60" cy="60" r="54" stroke="#e11d48" stroke-width="4"/>
+              <path d="M40 78 L55 48 L72 56 L82 40" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="66" cy="34" r="8" fill="#ffffff"/>
+              <path d="M35 88 H85" stroke="#e11d48" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="emblem-text">ВЫХОДИТЬ ЗА РАМКИ</div>
+          <div class="emblem-city">СТАВРОПОЛЬ • 2-Й ЮГО-ЗАПАДНЫЙ ПР., 2Б</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="directions" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>НАПРАВЛЕНИЯ ТРЕНИРОВОК</h2>
+        <p>Выберите возрастную группу, чтобы посмотреть подходящие секции</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все направления</button>
+        <button class="filter-btn" data-filter="kids">Дети (с 3-х лет)</button>
+        <button class="filter-btn" data-filter="adults">Взрослые</button>
+        <button class="filter-btn" data-filter="flex">Йога и растяжка</button>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid">
+        <div class="card" data-category="adults kids">
+          <span class="card-badge">Ударная техника</span>
+          <h3>Бокс</h3>
+          <p>Постановка удара, защита, работа на лапах и снарядная подготовка для новичков и опытных.</p>
+          <button class="card-link" onclick="selectDirection('Бокс')">Записаться →</button>
+        </div>
+
+        <div class="card" data-category="adults kids">
+          <span class="card-badge">Смешанный стиль</span>
+          <h3>ММА и Панкратион</h3>
+          <p>Универсальная подготовка: сочетание ударной техники в стойке и борьбы в партере.</p>
+          <button class="card-link" onclick="selectDirection('ММА и Панкратион')">Записаться →</button>
+        </div>
+
+        <div class="card" data-category="adults kids">
+          <span class="card-badge">Борьба</span>
+          <h3>Грэпплинг и Джиу-джитсу</h3>
+          <p>Техника болевых и удушающих приёмов, контроль соперника и развитие выносливости.</p>
+          <button class="card-link" onclick="selectDirection('Грэпплинг и Джиу-джитсу')">Записаться →</button>
+        </div>
+
+        <div class="card" data-category="kids adults">
+          <span class="card-badge">С 3-х лет</span>
+          <h3>Самбо и Вольная борьба</h3>
+          <p>Базовая акробатика, координация, уверенность в себе и дисциплина для детей и подростков.</p>
+          <button class="card-link" onclick="selectDirection('Самбо и Вольная борьба')">Записаться →</button>
+        </div>
+
+        <div class="card" data-category="adults">
+          <span class="card-badge">Самооборона</span>
+          <h3>Рукопашный бой</h3>
+          <p>Прикладная техника защиты, реакция и общая физическая подготовка в интенсивном темпе.</p>
+          <button class="card-link" onclick="selectDirection('Рукопашный бой')">Записаться →</button>
+        </div>
+
+        <div class="card" data-category="flex kids adults">
+          <span class="card-badge">Восстановление</span>
+          <h3>Йога и Стретчинг</h3>
+          <p>Гибкость, здоровый позвоночник и восстановление после нагрузок для взрослых и детей.</p>
+          <button class="card-link" onclick="selectDirection('Йога и Стретчинг')">Записаться →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trial" class="section trial-section">
+    <div class="container trial-box">
+      <div class="trial-info">
+        <div class="tag">Первый шаг</div>
+        <h2>ЗАПИСЬ НА ПРОБНУЮ ТРЕНИРОВКУ</h2>
+        <p>Оставьте заявку за 15 секунд — администратор подскажет расписание вашей группы и ответит в мессенджере.</p>
+        <ul class="address-list">
+          <li><strong>Адрес:</strong> г. Ставрополь, 2-й Юго-Западный проезд, 2Б (2 этаж)</li>
+          <li><strong>Режим работы:</strong> ежедневно с 09:00 до 22:00</li>
+        </ul>
+      </div>
+
+      <form class="trial-form" id="trialForm">
+        <label>
+          <span>Ваше имя (или имя родителя)</span>
+          <input type="text" id="clientName" placeholder="Например, Алексей" required />
+        </label>
+
+        <label>
+          <span>Направление</span>
+          <select id="directionSelect">
+            <option value="Бокс">Бокс</option>
+            <option value="ММА и Панкратион">ММА и Панкратион</option>
+            <option value="Грэпплинг и Джиу-джитсу">Грэпплинг и Джиу-джитсу</option>
+            <option value="Самбо и Вольная борьба">Самбо и Вольная борьба</option>
+            <option value="Рукопашный бой">Рукопашный бой</option>
+            <option value="Йога и Стретчинг">Йога и Стретчинг</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Для кого тренировка</span>
+          <select id="ageGroup">
+            <option value="Взрослая группа">Взрослая группа</option>
+            <option value="Ребёнок (3–6 лет)">Ребёнок (3–6 лет)</option>
+            <option value="Подросток (7–15 лет)">Подросток (7–15 лет)</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Телефон для связи</span>
+          <input type="tel" id="clientPhone" placeholder="+7 (___) ___-__-__" required />
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-full">Записаться на тренировку</button>
+        <div class="form-result" id="formResult"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© Академия единоборств • Ставрополь, 2-й Юго-Западный проезд, 2Б</div>
+      <div>Концепт сайта разработан для презентации клуба</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
